@@ -3,10 +3,6 @@
 - 🎓 Cursando Engenharia da Computação - CEFET-MG.
 
 
-![João P's GitHub stats](https://github-readme-stats.vercel.app/api?username=joaopaulocruzdefaria&theme=dark)
-
-
-
   **&nbsp;&nbsp;&nbsp;&nbsp;Tecnologias:** 
 <br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
